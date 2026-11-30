@@ -25,6 +25,3 @@ print("Yash marks:", s1.get_marks())
 print("John marks:", s2.get_marks())
 print("Rohit marks:", s3.get_marks())
 
-
-
-
